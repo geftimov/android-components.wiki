@@ -6,6 +6,7 @@
 ####If you want to use :
 
 [InactivityTimer.java](https://github.com/geftimov/android-components/blob/master/components/src/main/java/com/eftimoff/components/time/inactivity/InactivityTimer.java)
+<br/>
 [InactivityTimerListener.java](https://github.com/geftimov/android-components/blob/master/components/src/main/java/com/eftimoff/components/time/inactivity/InactivityTimerListener.java)
 
 ####Sample:
