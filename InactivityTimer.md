@@ -10,7 +10,7 @@
 
 ####Sample:
 
-public class InactivityTimerActivity extends AppCompatActivity {
+    public class InactivityTimerActivity extends AppCompatActivity {
 
     private InactivityTimer inactivityTimer;
 
