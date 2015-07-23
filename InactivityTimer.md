@@ -2,8 +2,6 @@
 
 (Timer that triger the listener after milliseconds of inactivity.)
 
-![](https://github.com/geftimov/android-components/blob/master/art/InactivityTimer.gif)
-
 <br/>
 ####If you want to use :
 
