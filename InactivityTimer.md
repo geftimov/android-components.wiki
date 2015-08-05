@@ -39,10 +39,4 @@
         super.onResume();
         inactivityTimer.resetTimer();
     }
-
-    @Override
-    public void onStop() {
-        super.onStop();
-        inactivityTimer.stopTimer();
-    }
 }
